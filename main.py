@@ -1,25 +1,25 @@
 #!/usr/bin/env python3
 """
-Main script to download and setup Spider dataset for Text2SQL tasks.
-Run this from the project root directory.
+Download and set up the Spider dataset.
+
+This is a thin wrapper around scripts/download_spider.py and accepts the same
+arguments, for example:
+
+    python main.py --full            # full Spider with SQLite databases
+    python main.py --verify          # only check an existing download
+    python main.py --explore         # show sample questions afterwards
+
+Run it from the project root.
 """
 
+import runpy
 import sys
 from pathlib import Path
 
-# Add project root to Python path
-project_root = Path(__file__).parent
-sys.path.append(str(project_root))
-
-# Import from utils
-from utils.others.spider_downloader import SpiderDatasetDownloader
-
-def main():
-    """Main function - all logic is now in spider_downloader.py"""
-    # Import and run the main function from spider_downloader
-    from utils.others.spider_downloader import main as spider_main
-    return spider_main()
+PROJECT_ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(PROJECT_ROOT))
 
 if __name__ == "__main__":
-    success = main()
-    sys.exit(0 if success else 1)
+    script = PROJECT_ROOT / "scripts" / "download_spider.py"
+    sys.argv[0] = str(script)
+    runpy.run_path(str(script), run_name="__main__")
