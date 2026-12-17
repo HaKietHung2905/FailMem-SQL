@@ -1,0 +1,141 @@
+{
+  "run_name": "spider/semantic_rag/seed-none",
+  "started_at": "2026-10-30T03:47:26",
+  "argv": [
+    "/Users/hung/Learn/EvoRobust_SQL/scripts/generate_predictions.py",
+    "--questions",
+    "data/raw/spider/dev.json",
+    "--db",
+    "data/raw/spider/database",
+    "--output",
+    "results/ablation/spider/online/semantic_rag/seed-none.tsv",
+    "--top_k",
+    "3",
+    "--chromadb_persist_dir",
+    "./data/embeddings/chroma_db",
+    "--reasoning_config",
+    "./configs/reasoning_config.yaml",
+    "--run_name",
+    "spider/semantic_rag/seed-none",
+    "--use_chromadb"
+  ],
+  "args": {
+    "questions": "data/raw/spider/dev.json",
+    "db": "data/raw/spider/database",
+    "output": "results/ablation/spider/online/semantic_rag/seed-none.tsv",
+    "use_chromadb": true,
+    "chromadb_config": null,
+    "chromadb_persist_dir": "./data/embeddings/chroma_db",
+    "top_k": 3,
+    "use_semantic": false,
+    "semantic_config": null,
+    "use_reasoning_bank": false,
+    "reasoning_config": "./configs/reasoning_config.yaml",
+    "rb_memory_dir": null,
+    "fresh_memory": false,
+    "rb_frozen": false,
+    "shuffle_seed": null,
+    "allow_gold_in_memory": false,
+    "run_name": "spider/semantic_rag/seed-none",
+    "limit": null,
+    "resume": false,
+    "checkpoint_size": null
+  },
+  "git": {
+    "commit": "4654e15a942342b99a7ec47bb9aeb245d6250c8e",
+    "branch": "master",
+    "dirty": true,
+    "dirty_files": [
+      "M configs/reasoning_config.yaml",
+      " M configs/reasoning_config_wikisql.yaml",
+      " M scripts/evaluate_wikisql.py",
+      " M scripts/generate_predictions.py",
+      " M src/data/sql_parser.py",
+      " M src/generation/sql_generator.py",
+      " M src/models/google_genai.py",
+      " M src/reasoning/evaluator.py",
+      " M src/reasoning/reasoning_pipeline.py",
+      " M src/reasoning/self_consistency.py",
+      " M src/robustness/compare_configs.py",
+      "?? results/ablation/",
+      "?? results/official_eval/",
+      "?? results/timing_mem/",
+      "?? results/timing_test.consolidation.jsonl",
+      "?? results/timing_test.majority_vote.tsv",
+      "?? results/timing_test.trace.jsonl",
+      "?? results/timing_test.tsv",
+      "?? scripts/analyze_ablation.py",
+      "?? scripts/check_prompt_leakage.py",
+      "?? scripts/official_spider_eval.py",
+      "?? scripts/run_ablation.py",
+      "?? tests/test_hardness_official.py",
+      "?? tests/test_run_artifacts.py",
+      "?? tests/test_self_consistency_outcomes.py",
+      "?? utils/run_artifacts.py"
+    ]
+  },
+  "environment": {
+    "python": "3.9.23",
+    "platform": "macOS-15.7.7-arm64-arm-64bit",
+    "env": {
+      "MODEL_NAME": "meta/llama-4-maverick-17b-128e-instruct-maas",
+      "GEMINI_MODEL": "meta/llama-4-maverick-17b-128e-instruct-maas",
+      "USE_VERTEX_AI": "false",
+      "VERTEX_AI_LOCATION": "us-east5",
+      "GOOGLE_CLOUD_PROJECT": "<set>",
+      "SPIDER_PROMPT_EXAMPLES": "train"
+    },
+    "packages": {
+      "chromadb": "0.4.24",
+      "sentence-transformers": "5.1.0",
+      "google-generativeai": "0.7.2",
+      "google-cloud-aiplatform": "1.135.0",
+      "sqlparse": "0.5.3",
+      "nltk": "3.9.1",
+      "numpy": "1.24.4"
+    }
+  },
+  "questions": {
+    "path": "data/raw/spider/dev.json",
+    "sha256": "b5a0401f1ab5ef6dce8c19d82eea256a017535c8a4cfdb8dc50f034d208d5614",
+    "n": 1034
+  },
+  "components": {
+    "semantic_layer": false,
+    "semantic_rag": true,
+    "reasoning_bank": false
+  },
+  "llm": {
+    "model_name": "meta/llama-4-maverick-17b-128e-instruct-maas",
+    "backend": "Vertex AI MaaS",
+    "primary_temperature": 0.0,
+    "max_output_tokens": 2048,
+    "spider_prompt_examples": "train"
+  },
+  "semantic_rag": {
+    "top_k": 3,
+    "persist_dir": "./data/embeddings/chroma_db",
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "reasoning_bank": null,
+  "shuffle_seed": null,
+  "finished_at": "2026-10-30T05:28:24",
+  "complete": true,
+  "n_done": 1034,
+  "n_failed_this_process": 0,
+  "cost": {
+    "n_questions": 1034,
+    "wall_s_total": 6057.28,
+    "wall_s_mean": 5.858,
+    "calls_total": 1053,
+    "calls_mean": 1.018,
+    "http_requests_total": 1151,
+    "http_requests_mean": 1.113,
+    "prompt_tokens_total": 3048417,
+    "prompt_tokens_mean": 2948.179,
+    "completion_tokens_total": 33503,
+    "completion_tokens_mean": 32.401,
+    "latency_s_total": 5513.375,
+    "latency_s_mean": 5.332
+  }
+}

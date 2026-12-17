@@ -1,0 +1,21 @@
+{
+  "profile": {
+    "intensity": 0.1652288669243182,
+    "operator_weights": {
+      "keyboard_slip": 0.08834835792988315,
+      "char_swap": 0.11218580445957589,
+      "char_delete": 0.030932617269821674,
+      "char_duplicate": 0.09024505557244857,
+      "char_insert_random": 0.03915479575880682,
+      "case_toggle": 0.10776084773971395,
+      "common_misspelling": 0.24643309236003377,
+      "space_merge": 0.1414329434474131,
+      "space_split": 0.1435064854623031
+    },
+    "ops_per_word": 2
+  },
+  "fitness": 0.25,
+  "clean_error_rate": 0.25,
+  "sample_size": 8,
+  "seed": 42
+}

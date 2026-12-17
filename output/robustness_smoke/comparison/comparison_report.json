@@ -1,0 +1,48 @@
+{
+  "baseline_error_rate": 0.12862669245647973,
+  "configs": [
+    {
+      "config": "baseline",
+      "flags": [],
+      "exact_match_accuracy": 0.6779497098646035,
+      "execution_accuracy": 0.8713733075435203,
+      "error_rate": 0.12862669245647973,
+      "error_rate_reduction_vs_baseline": 0.0,
+      "total_evaluated": 1034
+    },
+    {
+      "config": "semantic_rag",
+      "flags": [
+        "--use_chromadb"
+      ],
+      "exact_match_accuracy": 0.6692456479690522,
+      "execution_accuracy": 0.874274661508704,
+      "error_rate": 0.12572533849129597,
+      "error_rate_reduction_vs_baseline": 0.022556390977443674,
+      "total_evaluated": 1034
+    },
+    {
+      "config": "reasoning_bank",
+      "flags": [
+        "--use_reasoning_bank"
+      ],
+      "exact_match_accuracy": 0.6682785299806576,
+      "execution_accuracy": 0.8723404255319149,
+      "error_rate": 0.12765957446808507,
+      "error_rate_reduction_vs_baseline": 0.0075187969924818,
+      "total_evaluated": 1034
+    },
+    {
+      "config": "semantic_rag_and_reasoning_bank",
+      "flags": [
+        "--use_chromadb",
+        "--use_reasoning_bank"
+      ],
+      "exact_match_accuracy": 0.6731141199226306,
+      "execution_accuracy": 0.8733075435203095,
+      "error_rate": 0.12669245647969052,
+      "error_rate_reduction_vs_baseline": 0.015037593984962737,
+      "total_evaluated": 1034
+    }
+  ]
+}

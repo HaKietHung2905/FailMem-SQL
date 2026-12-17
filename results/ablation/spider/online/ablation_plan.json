@@ -1,0 +1,54 @@
+{
+  "dataset": "spider",
+  "protocol": "online",
+  "configs": [
+    "template_only",
+    "semantic_layer",
+    "semantic_rag",
+    "layer_rag",
+    "reasoning_bank",
+    "rag_rb",
+    "full"
+  ],
+  "seeds": [
+    "none",
+    "1"
+  ],
+  "prompt_examples": "train",
+  "questions": "data/raw/spider/dev.json",
+  "n": 1034,
+  "questions_sha256": "b5a0401f1ab5ef6dce8c19d82eea256a017535c8a4cfdb8dc50f034d208d5614",
+  "git": {
+    "commit": "4654e15a942342b99a7ec47bb9aeb245d6250c8e",
+    "branch": "master",
+    "dirty": true,
+    "dirty_files": [
+      "M configs/reasoning_config.yaml",
+      " M configs/reasoning_config_wikisql.yaml",
+      " M scripts/evaluate_wikisql.py",
+      " M scripts/generate_predictions.py",
+      " M src/data/sql_parser.py",
+      " M src/generation/sql_generator.py",
+      " M src/models/google_genai.py",
+      " M src/reasoning/evaluator.py",
+      " M src/reasoning/reasoning_pipeline.py",
+      " M src/reasoning/self_consistency.py",
+      " M src/robustness/compare_configs.py",
+      "?? results/ablation/",
+      "?? results/official_eval/",
+      "?? results/timing_mem/",
+      "?? results/timing_test.consolidation.jsonl",
+      "?? results/timing_test.majority_vote.tsv",
+      "?? results/timing_test.trace.jsonl",
+      "?? results/timing_test.tsv",
+      "?? scripts/analyze_ablation.py",
+      "?? scripts/check_prompt_leakage.py",
+      "?? scripts/official_spider_eval.py",
+      "?? scripts/run_ablation.py",
+      "?? tests/test_hardness_official.py",
+      "?? tests/test_run_artifacts.py",
+      "?? tests/test_self_consistency_outcomes.py",
+      "?? utils/run_artifacts.py"
+    ]
+  }
+}

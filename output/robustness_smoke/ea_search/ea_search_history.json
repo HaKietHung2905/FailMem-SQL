@@ -1,0 +1,80 @@
+[
+  {
+    "generation": 1,
+    "best_fitness": 0.25,
+    "mean_fitness": 0.08333333333333333,
+    "best_profile": {
+      "intensity": 0.1652288669243182,
+      "operator_weights": {
+        "keyboard_slip": 0.08834835792988315,
+        "char_swap": 0.11218580445957589,
+        "char_delete": 0.030932617269821674,
+        "char_duplicate": 0.09024505557244857,
+        "char_insert_random": 0.03915479575880682,
+        "case_toggle": 0.10776084773971395,
+        "common_misspelling": 0.24643309236003377,
+        "space_merge": 0.1414329434474131,
+        "space_split": 0.1435064854623031
+      },
+      "ops_per_word": 2
+    },
+    "best_result": {
+      "fitness": 0.25,
+      "noisy_error_rate": 0.5,
+      "clean_error_rate": 0.25,
+      "realism_penalty": 0.0
+    }
+  },
+  {
+    "generation": 2,
+    "best_fitness": 0.125,
+    "mean_fitness": 0.020833333333333332,
+    "best_profile": {
+      "intensity": 0.44416745861011453,
+      "operator_weights": {
+        "keyboard_slip": 0.11011494537327104,
+        "char_swap": 0.08477873154684049,
+        "char_delete": 0.023816749990194865,
+        "char_duplicate": 0.17397791686108585,
+        "char_insert_random": 0.11209125264724136,
+        "case_toggle": 0.1529454879231258,
+        "common_misspelling": 0.09013124674708545,
+        "space_merge": 0.11507457084687522,
+        "space_split": 0.13706909806427983
+      },
+      "ops_per_word": 2
+    },
+    "best_result": {
+      "fitness": 0.125,
+      "noisy_error_rate": 0.375,
+      "clean_error_rate": 0.25,
+      "realism_penalty": 0.0
+    }
+  },
+  {
+    "generation": 3,
+    "best_fitness": 0.25,
+    "mean_fitness": 0.10416666666666667,
+    "best_profile": {
+      "intensity": 0.4610057594369927,
+      "operator_weights": {
+        "keyboard_slip": 0.20005976328908914,
+        "char_swap": 0.05871342761588508,
+        "char_delete": 0.0,
+        "char_duplicate": 0.4015549936460462,
+        "char_insert_random": 0.33967181544897956,
+        "case_toggle": 0.0,
+        "common_misspelling": 0.0,
+        "space_merge": 0.0,
+        "space_split": 0.0
+      },
+      "ops_per_word": 2
+    },
+    "best_result": {
+      "fitness": 0.25,
+      "noisy_error_rate": 0.5,
+      "clean_error_rate": 0.25,
+      "realism_penalty": 0.0
+    }
+  }
+]
